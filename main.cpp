@@ -7,6 +7,7 @@
 #include <stdio.h>
 #include <string.h>
 #include "lru.h"
+#include "lirs.h"
 //#include "lfu.h"
 //#include "arc.h"
 //#include "mq.h"
@@ -23,7 +24,7 @@ void usage()
 {
 	fprintf(stderr,
 		"Usage: %s -m <cache policy> -i <1:TCP/2:MSR> -f <filename>\n\n\
-		-m <cache policy>  LRU, MRU, LFU, MQ, ARC, LeCar, Exp ...\n\
+		-m <cache policy>  LRU, MRU, LFU, LIRS, MQ, ARC, LeCar, Exp ...\n\
 		-f <TCP or MSR> 1: TPC 2: MSR traces\n\
 		-i <filename> \n\
 		-s <cacheSize> \n\
@@ -68,6 +69,7 @@ int main(int argc, char* argv[])
 	bool LRU = false;
 	bool MRU = false; 
 	bool LFU = false; 
+	bool LIRS = false;
 	bool MQ = false;
 	bool ARC = false;
 	bool LeCaR = false; 
@@ -100,6 +102,7 @@ int main(int argc, char* argv[])
 		    cache_policy = argv[j++];
 		    if(cache_policy == "LRU") LRU = true;    //LRUCache ca(CACHESIZE*1024*1024*2);
 		    else if(cache_policy == "LFU") LFU = true; //LFUCache ca(CACHESIZE*1024*1024*2);
+			else if(cache_policy == "LIRS") LIRS = true;//LIRSCache ca(CACHESIZE*1024*1024*2);
 		    else if(cache_policy == "ARC") ARC = true; //ARCache ca(CACHESIZE*1024*1024*2);
 		    else if(cache_policy == "MRU")  MRU = true; //MRUCache ca(CACHESIZE*1024*1024*2);
 		    else if(cache_policy == "MQ") MQ = true; //MQCache ca(CACHESIZE*1024*1024*2);
@@ -222,6 +225,58 @@ int main(int argc, char* argv[])
 		// close the input file 
 		myfile.close();
 	}
+
+	//LIRS
+	else if(LIRS){
+		LIRSCache ca(csize);
+
+		if (myfile.is_open()) {
+			while(!myfile.eof())
+			{
+				if(trace_type == 2){  // for MSR traces
+					getline(myfile,temp1,','); //timestamp
+					getline(myfile,temp2,','); //device
+					getline(myfile,temp3,','); //disk
+					getline(myfile,temp4,','); //read or write
+					getline(myfile,temp5,','); //offset
+					getline(myfile,temp6,','); //request size
+					getline(myfile,temp7);     //temp
+
+					if (!temp1.empty()){
+						timestamp = std::stoll(temp1);
+						device = temp2;
+						disk = std::stoi(temp3);
+						rwtype = temp4;
+						offset = std::stoll(temp5);
+						size = std::stoi(temp6);
+
+						//request unit: 4KB
+						for(int i = 0; i < (int)ceil(size/(4.0*1024)); i++){
+							ca.refer(offset + i*1024*4, rwtype);
+						}
+
+						count = count + 1;
+					}
+				}else{    // for TPC-H traces
+					while (myfile >> timestamp2 >> key >> AccessPattern) {
+						ca.refer(key, rwtype);
+					}
+				}
+			}
+		}else{
+			std::cerr << "error: unable to open input file" << std::endl;
+			return -1;
+		}
+
+		// print cache hit
+		ca.cachehits();
+
+		std::cout << std::endl;
+
+		// close the input file
+		myfile.close();
+	}
+
 	else{
 
 		std::cerr << "cannot find a proper cache policy" << std::endl;
