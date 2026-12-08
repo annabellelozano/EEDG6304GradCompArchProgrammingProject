@@ -1,0 +1,22 @@
+# ========================================
+# Workload Datasets
+# ========================================
+
+# Ignore large uncompressed datasets
+*.csv
+
+# Preserve the shortened testing dataset
+!hm_1_short.csv
+
+# ========================================
+# Compiled C++ Files
+# ========================================
+
+*.o
+cache
+
+# ========================================
+# macOS System Files
+# ========================================
+
+.DS_Store
