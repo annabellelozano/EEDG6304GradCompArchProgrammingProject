@@ -2,6 +2,9 @@
 # Workload Datasets
 # ========================================
 
+# Ignore the experimental workload directory
+workloads/
+
 # Ignore large uncompressed datasets
 *.csv
 
@@ -14,6 +17,13 @@
 
 *.o
 cache
+
+# ========================================
+# Temporary Testing Files
+# ========================================
+
+cacheus_test
+cacheus_test.cpp
 
 # ========================================
 # macOS System Files
