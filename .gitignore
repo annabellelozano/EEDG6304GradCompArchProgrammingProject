@@ -8,6 +8,9 @@ workloads/
 # Ignore large uncompressed datasets
 *.csv
 
+# Preserve experimental result CSV files
+!results/**/*.csv
+
 # Preserve the shortened testing dataset
 !hm_1_short.csv
 

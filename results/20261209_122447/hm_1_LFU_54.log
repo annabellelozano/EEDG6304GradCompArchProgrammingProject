@@ -1,0 +1,8 @@
+File: ../../workloads/hm_1.csv Policy: LFU  Cache size: 54
+LFU Algorithm is used
+Cache size is: 54
+calls: 2310293, hits: 45166, readHits: 44040, writeHits: 1126, evictedDirtyPage: 141449
+
+real 2.58
+user 2.53
+sys 0.02

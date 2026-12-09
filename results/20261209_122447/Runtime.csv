@@ -1,0 +1,6 @@
+Workload,Policy,CacheSize,RuntimeSeconds
+hm_1,LRU,54,1.35
+hm_1,LFU,54,2.58
+hm_1,LIRS,54,2.98
+hm_1,ARC,54,2.27
+hm_1,CACHEUS,54,3.70

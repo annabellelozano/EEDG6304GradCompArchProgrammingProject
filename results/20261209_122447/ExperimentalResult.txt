@@ -1,0 +1,5 @@
+../../workloads/hm_1.csv LRU CacheSize 54 calls 2310293 hits 61554 hitRatio 0.0266434 readHits 55527 readHitRatio 0.0240346 writeHits 6027 writeHitRatio 0.00260876 evictedDirtyPage 141668
+../../workloads/hm_1.csv LFU CacheSize 54 calls 2310293 hits 45166 hitRatio 0.0195499 readHits 44040 readHitRatio 0.0190625 writeHits 1126 writeHitRatio 0.000487384 evictedDirtyPage 141449
+../../workloads/hm_1.csv LIRS CacheSize 54 calls 2310293 hits 134494 hitRatio 0.0582151 readHits 128620 readHitRatio 0.0556726 writeHits 5874 writeHitRatio 0.00254253 evictedDirtyPage 138933
+../../workloads/hm_1.csv ARC CacheSize 54 calls 2310293 hits 171292 hitRatio 0.074143 readHits 164235 readHitRatio 0.0710884 writeHits 7057 writeHitRatio 0.00305459 evictedDirtyPage 139368
+../../workloads/hm_1.csv CACHEUS CacheSize 54 calls 2310293 hits 199911 hitRatio 0.0865306 readHits 195495 readHitRatio 0.0846191 writeHits 4416 writeHitRatio 0.00191145 evictedDirtyPage 140045

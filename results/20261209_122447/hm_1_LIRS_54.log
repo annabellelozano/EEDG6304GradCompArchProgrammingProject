@@ -1,0 +1,7 @@
+File: ../../workloads/hm_1.csv Policy: LIRS  Cache size: 54
+LIRS Algorithm is used
+Cache size is: 54
+calls: 2310293, hits: 134494, readHits: 128620, writeHits: 5874, evictedDirtyPage: 138933
+real 2.98
+user 2.96
+sys 0.01
