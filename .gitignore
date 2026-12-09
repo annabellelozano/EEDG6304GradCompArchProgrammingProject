@@ -17,6 +17,15 @@ workloads/
 # Preserve the LFU anomaly validation workload
 !lfu_anomaly_test.csv
 
+# Preserve the LIRS validation workload
+!lirs_validation_test.csv
+
+# Preserve the ARC validation workload
+!arc_validation_test.csv
+
+# Preserve the Cacheus validation workload
+!cacheus_validation_test.csv
+
 # ========================================
 # Compiled C++ Files
 # ========================================
