@@ -1,0 +1,8 @@
+File: ../../workloads/proj_0.csv Policy: LRU  Cache size: 4129
+LRU Algorithm is used
+Cache size is: 4129
+calls: 40254477, hits: 2142530, readHits: 186239, writeHits: 1956291, evictedDirtyPage: 35962957
+
+real 16.38
+user 16.27
+sys 0.08

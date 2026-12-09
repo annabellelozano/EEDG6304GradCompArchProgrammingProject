@@ -1,0 +1,8 @@
+File: ../../workloads/mds_0.csv Policy: LRU  Cache size: 7028
+LRU Algorithm is used
+Cache size is: 7028
+calls: 2905405, hits: 1370537, readHits: 59099, writeHits: 1311438, evictedDirtyPage: 729434
+
+real 1.68
+user 1.66
+sys 0.01

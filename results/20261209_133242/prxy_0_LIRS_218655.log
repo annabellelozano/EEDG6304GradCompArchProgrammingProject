@@ -1,0 +1,7 @@
+File: ../../workloads/prxy_0.csv Policy: LIRS  Cache size: 218655
+LIRS Algorithm is used
+Cache size is: 218655
+calls: 22136693, hits: 21897743, readHits: 751453, writeHits: 21146290, evictedDirtyPage: 17961
+real 20.12
+user 19.94
+sys 0.16

@@ -1,0 +1,17 @@
+File: ../../workloads/proj_0.csv Policy: CACHEUS  Cache size: 165143
+CACHEUS Algorithm is used
+Cache size is: 165143
+calls: 40254477, hits: 37622288, readHits: 1014765, writeHits: 36607523, evictedDirtyPage: 1166770
+SR-LRU Evictions: 1214507
+CR-LFU Evictions: 1252485
+Agreed Evictions: 54
+SR-LRU History Hits: 416412
+CR-LFU History Hits: 400964
+Final SR-LRU Weight: 0.943973
+Final CR-LFU Weight: 0.056027
+Final Learning Rate: 0.00418642
+Learning Rate Evaluations: 243
+
+real 43.80
+user 43.61
+sys 0.15

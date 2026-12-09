@@ -1,0 +1,17 @@
+File: ../../workloads/prxy_0.csv Policy: CACHEUS  Cache size: 48590
+CACHEUS Algorithm is used
+Cache size is: 48590
+calls: 22136693, hits: 21496498, readHits: 552923, writeHits: 20943575, evictedDirtyPage: 368273
+SR-LRU Evictions: 400428
+CR-LFU Evictions: 191054
+Agreed Evictions: 123
+SR-LRU History Hits: 136447
+CR-LFU History Hits: 152680
+Final SR-LRU Weight: 0.0101388
+Final CR-LFU Weight: 0.989861
+Final Learning Rate: 0.00464088
+Learning Rate Evaluations: 455
+
+real 28.65
+user 28.43
+sys 0.19

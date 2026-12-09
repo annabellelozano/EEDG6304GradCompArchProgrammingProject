@@ -1,0 +1,8 @@
+File: ../../workloads/mds_0.csv Policy: ARC  Cache size: 562274
+ARC Algorithm is used
+Cache size is: 562274
+calls: 2905405, hits: 2076594, readHits: 123758, writeHits: 1952836, evictedDirtyPage: 10254
+
+real 2.29
+user 2.26
+sys 0.02

@@ -1,0 +1,8 @@
+File: ../../workloads/prxy_0.csv Policy: ARC  Cache size: 24295
+ARC Algorithm is used
+Cache size is: 24295
+calls: 22136693, hits: 20473562, readHits: 345886, writeHits: 20127676, evictedDirtyPage: 1209374
+
+real 19.77
+user 19.60
+sys 0.15

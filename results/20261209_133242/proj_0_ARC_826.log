@@ -1,0 +1,8 @@
+File: ../../workloads/proj_0.csv Policy: ARC  Cache size: 826
+ARC Algorithm is used
+Cache size is: 826
+calls: 40254477, hits: 2315861, readHits: 153240, writeHits: 2162621, evictedDirtyPage: 35751129
+
+real 36.56
+user 36.37
+sys 0.17

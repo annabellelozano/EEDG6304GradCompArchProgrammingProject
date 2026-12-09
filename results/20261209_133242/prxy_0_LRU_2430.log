@@ -1,0 +1,8 @@
+File: ../../workloads/prxy_0.csv Policy: LRU  Cache size: 2430
+LRU Algorithm is used
+Cache size is: 2430
+calls: 22136693, hits: 11751230, readHits: 287705, writeHits: 11463525, evictedDirtyPage: 9879988
+
+real 14.65
+user 14.51
+sys 0.13

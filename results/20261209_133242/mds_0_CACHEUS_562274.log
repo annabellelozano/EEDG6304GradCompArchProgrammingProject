@@ -1,0 +1,17 @@
+File: ../../workloads/mds_0.csv Policy: CACHEUS  Cache size: 562274
+CACHEUS Algorithm is used
+Cache size is: 562274
+calls: 2905405, hits: 2079846, readHits: 123928, writeHits: 1955918, evictedDirtyPage: 12884
+SR-LRU Evictions: 166182
+CR-LFU Evictions: 97103
+Agreed Evictions: 0
+SR-LRU History Hits: 2170
+CR-LFU History Hits: 3560
+Final SR-LRU Weight: 0.837701
+Final CR-LFU Weight: 0.162299
+Final Learning Rate: 0.00118118
+Learning Rate Evaluations: 5
+
+real 3.50
+user 3.47
+sys 0.03

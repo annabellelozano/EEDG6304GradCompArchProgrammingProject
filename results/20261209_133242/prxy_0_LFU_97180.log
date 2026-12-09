@@ -1,0 +1,8 @@
+File: ../../workloads/prxy_0.csv Policy: LFU  Cache size: 97180
+LFU Algorithm is used
+Cache size is: 97180
+calls: 22136693, hits: 21284588, readHits: 641419, writeHits: 20643169, evictedDirtyPage: 614765
+
+real 20.07
+user 19.90
+sys 0.16
